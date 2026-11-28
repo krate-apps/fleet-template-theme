@@ -34,4 +34,7 @@
   --fleet-status-ok: #95d5a0;
   --fleet-status-warn: #e6c07b;
   --fleet-status-bad: #f07178;
+  --fleet-ratio-low: #f07178;
+  --fleet-ratio-mid: #e6c07b;
+  --fleet-ratio-high: #95d5a0;
 }
